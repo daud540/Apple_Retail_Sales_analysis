@@ -1,0 +1,18 @@
+--1.Find the number of stores in each country.
+--2.Calculate the total number of units sold by each store.
+--3.Identify how many sales occurred in December 2023.
+--4.Determine how many stores have never had a warranty claim filed.
+--5.Calculate the percentage of warranty claims marked as "Pending".
+--6.Identify which store had the highest total units sold in the three year.
+--7.Count the number of unique products sold in the three year.
+--8.Find the average price of products in each category.
+--9.How many warranty claims were filed in 2020?
+--10.For each store, identify the best-selling day based on highest quantity sold.
+
+--11.Identify the least selling product in each country for each year based on total units sold.
+--12.Calculate how many warranty claims were filed within 180 days of a product sale.
+--13.Determine how many warranty claims were filed for products launched in the last three years.
+--14.List the months in the last three years where sales exceeded 5,000 units in the USA.
+--15.Identify the product category with the most warranty claims filed in the last two years.
+--16.Determine the percentage chance of receiving warranty claims after each purchase for each country.
+--17.Calculate the correlation between product price and warranty claims for products sold in the last five years, segmented by price range.
